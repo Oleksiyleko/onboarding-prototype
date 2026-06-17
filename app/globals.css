@@ -121,9 +121,30 @@
     @apply border-border outline-ring/50;
     }
   body {
-    @apply bg-background text-foreground;
+    @apply overflow-x-clip bg-background text-foreground;
     }
   html {
-    @apply font-sans;
+    @apply overflow-x-clip font-sans;
     }
+}
+
+@keyframes onboarding-header-aurora {
+  0% {
+    background-position: -22% 0%, 18% 0%, 72% 0%, 118% 0%;
+    opacity: 0.37;
+  }
+  50% {
+    background-position: 18% 0%, 60% 0%, 108% 0%, 72% 0%;
+    opacity: 0.43;
+  }
+  100% {
+    background-position: 42% 0%, -8% 0%, 54% 0%, 96% 0%;
+    opacity: 0.39;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .onboarding-header-aurora {
+    animation: none;
+  }
 }
